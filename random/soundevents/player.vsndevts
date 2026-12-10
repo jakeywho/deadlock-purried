@@ -318,7 +318,7 @@
 	Player.Melee.Parry.Success.Shared = 
 	{
 		base = "Base.Ability"
-		volume = 0.0
+		volume = 6.0
 		vsnd_files = 
 		[
 			"sounds/player/melee/shared/purried/purried_05.vsnd",
