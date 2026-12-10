@@ -3,15 +3,17 @@
 # needs CSDK 12 for resourcecompiler. run from the repo folder:
 #   .\build.ps1 -Csdk "C:\path\to\Reduced_CSDK_12"
 # (the folder that has csdkcfg.exe in it)
+# add -Bin bin_tools / bin_server / bin_cs2 to use a different resourcecompiler
 
 param(
     [Parameter(Mandatory = $true)][string]$Csdk,
-    [string]$Addon = "purried"
+    [string]$Addon = "purried",
+    [string]$Bin = "bin"
 )
 
 $ErrorActionPreference = "Stop"
 
-$rc       = Join-Path $Csdk "game\bin\win64\resourcecompiler.exe"
+$rc       = Join-Path $Csdk "game\$Bin\win64\resourcecompiler.exe"
 $content  = Join-Path $Csdk "content\citadel_addons\$Addon"
 $game     = Join-Path $Csdk "game\citadel_addons\$Addon"
 $shared   = "sounds\player\melee\shared"
@@ -32,7 +34,8 @@ function Reset-Addon {
 }
 
 function Compile($file) {
-    & $rc -nop4 -i $file
+    # csdk mixes deadlock and cs2 tools so the schemas never match exactly
+    & $rc -nop4 -danger_mode_ignore_schema_mismatches -i $file
     if ($LASTEXITCODE -ne 0) { throw "resourcecompiler failed on $file" }
 }
 
