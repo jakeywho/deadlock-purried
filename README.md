@@ -29,8 +29,8 @@ Game updates sometimes reset gameinfo.gi, just add the line again.
 
 ## Notes
 
-- The single versions replace `sounds/player/melee/shared/melee_parry_success.vsnd`. The game also plays that sound when your rank is protected in ranked, so you'll hear it there too
-- The random version ships its own `soundevents/player.vsndevts` so it can list all the takes. If a game update changes that file the random version needs rebuilding, and it won't work with other mods that change player sounds
+- Every version ships its own `soundevents/player.vsndevts` with the parry 12db louder. If a game update changes that file the mod needs rebuilding, and it won't work with other mods that change player sounds
+- The single versions replace `sounds/player/melee/shared/melee_parry_success.vsnd`. The game also plays that sound when your rank is protected in ranked, so you'll hear it there too (at normal volume)
 
 ## Building
 
@@ -44,4 +44,4 @@ Needs CSDK 12 on Windows. From the repo folder in PowerShell:
 
 Each version ends up in `dist\<version>\pak01_dir.vpk`.
 
-`random/soundevents/player.vsndevts` is the game's file with only the `Player.Melee.Parry.Success.Shared` event changed. Taken from the 2026-12-07 game files.
+`single/` and `random/` have the game's `player.vsndevts` with only the `Player.Melee.Parry.Success.Shared` event changed. Taken from the 2026-12-07 game files.

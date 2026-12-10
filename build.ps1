@@ -51,7 +51,7 @@ function Pack($name) {
 
 if (Test-Path $dist) { Remove-Item $dist -Recurse -Force }
 
-# single versions: replace melee_parry_success with one take
+# single versions: replace melee_parry_success with one take + louder soundevent
 foreach ($n in $nums) {
     Reset-Addon
     $dir = Join-Path $content $shared
@@ -59,6 +59,11 @@ foreach ($n in $nums) {
     $wav = Join-Path $dir "melee_parry_success.wav"
     Copy-Item (Join-Path $repo "sounds\purried_$n.wav") $wav
     Compile $wav
+    $evDir = Join-Path $content "soundevents"
+    New-Item $evDir -ItemType Directory -Force | Out-Null
+    $ev = Join-Path $evDir "player.vsndevts"
+    Copy-Item (Join-Path $repo "single\soundevents\player.vsndevts") $ev
+    Compile $ev
     Pack "purried_$n"
 }
 
