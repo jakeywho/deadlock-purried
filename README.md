@@ -34,11 +34,13 @@ Game updates sometimes reset gameinfo.gi, just add the line again.
 
 ## Building
 
-Needs CSDK 12 on Windows. From the repo folder:
+Needs CSDK 12 on Windows. From the repo folder in PowerShell:
 
 ```
 .\build.ps1 -Csdk "C:\path\to\Reduced_CSDK_12"
 ```
+
+`-Csdk` is the folder with `csdkcfg.exe` in it. It compiles the sounds with resourcecompiler and packs them with `vpk.ps1`, so nothing else is needed.
 
 Each version ends up in `dist\<version>\pak01_dir.vpk`.
 
