@@ -6,13 +6,13 @@ Replaces the parry sound in Deadlock with bananas_only saying "parried" (sounds 
 
 | version | clip |
 |---|---|
-| purried_05 | uppercut parry |
-| purried_06 | parries |
-| purried_07 | parry king |
-| purried_08 | parry king |
-| purried_16 | the master of melee |
-| purried_18 | 1700+ GAMES ON BEBOP |
-| purried_19 | Love you bananas |
+| purried_1 | uppercut parry |
+| purried_2 | parries |
+| purried_3 | parry king |
+| purried_4 | parry king |
+| purried_5 | the master of melee |
+| purried_6 | 1700+ GAMES ON BEBOP |
+| purried_7 | Love you bananas |
 | purried_random | picks one of the above every parry |
 
 All clips are from his Twitch channel, cleaned up and volume matched. The source wavs are in `sounds/`.

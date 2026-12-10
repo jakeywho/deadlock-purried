@@ -321,13 +321,13 @@
 		volume = 6.0
 		vsnd_files = 
 		[
-			"sounds/player/melee/shared/purried/purried_05.vsnd",
-			"sounds/player/melee/shared/purried/purried_06.vsnd",
-			"sounds/player/melee/shared/purried/purried_07.vsnd",
-			"sounds/player/melee/shared/purried/purried_08.vsnd",
-			"sounds/player/melee/shared/purried/purried_16.vsnd",
-			"sounds/player/melee/shared/purried/purried_18.vsnd",
-			"sounds/player/melee/shared/purried/purried_19.vsnd",
+			"sounds/player/melee/shared/purried/purried_1.vsnd",
+			"sounds/player/melee/shared/purried/purried_2.vsnd",
+			"sounds/player/melee/shared/purried/purried_3.vsnd",
+			"sounds/player/melee/shared/purried/purried_4.vsnd",
+			"sounds/player/melee/shared/purried/purried_5.vsnd",
+			"sounds/player/melee/shared/purried/purried_6.vsnd",
+			"sounds/player/melee/shared/purried/purried_7.vsnd",
 		]
 		vsnd_duration = 0.71
 	}

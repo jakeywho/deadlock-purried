@@ -19,7 +19,7 @@ $game     = Join-Path $Csdk "game\citadel_addons\$Addon"
 $shared   = "sounds\player\melee\shared"
 $repo     = $PSScriptRoot
 $dist     = Join-Path $repo "dist"
-$nums     = "05", "06", "07", "08", "16", "18", "19"
+$nums     = "1", "2", "3", "4", "5", "6", "7"
 
 if (-not (Test-Path $rc)) { throw "can't find $rc" }
 
