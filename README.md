@@ -29,7 +29,7 @@ Game updates sometimes reset gameinfo.gi, just add the line again.
 
 ## Notes
 
-- Every version ships its own `soundevents/player.vsndevts` with the parry 12db louder. If a game update changes that file the mod needs rebuilding, and it won't work with other mods that change player sounds
+- Every version ships its own `soundevents/player.vsndevts` with the parry 12db louder (18db in the random version). If a game update changes that file the mod needs rebuilding, and it won't work with other mods that change player sounds
 - The single versions replace `sounds/player/melee/shared/melee_parry_success.vsnd`. The game also plays that sound when your rank is protected in ranked, so you'll hear it there too (at normal volume)
 
 ## Building
